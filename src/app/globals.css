@@ -1,14 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600;700&display=swap");
 
 :root {
-  --ink: #31090d;
-  --paper: #f4eadb;
-  --warm: #e7d9c6;
+  --ink: #2b090c;
+  --paper: #f3eee6;
+  --warm: #e4dbcf;
   --line: rgba(89, 16, 22, 0.22);
-  --acid: #d5aa43;
-  --burgundy: #720f17;
-  --burgundy-dark: #3d090d;
-  --gold: #d8ae49;
+  --acid: #e2bd5a;
+  --burgundy: #6b1018;
+  --burgundy-dark: #35090d;
+  --gold: #dfb956;
 }
 
 * {
@@ -20,6 +20,7 @@
 html {
   scroll-behavior: smooth;
   background: var(--ink);
+  -webkit-text-size-adjust: 100%;
 }
 
 body {

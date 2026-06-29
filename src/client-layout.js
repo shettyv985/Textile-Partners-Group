@@ -2,7 +2,6 @@
 import { useEffect, useState } from "react";
 
 import { ReactLenis } from "lenis/react";
-import { ViewTransitions } from "next-view-transitions";
 
 export default function ClientLayout({ children }) {
   const [isMobile, setIsMobile] = useState(false);
@@ -45,11 +44,5 @@ export default function ClientLayout({ children }) {
         syncTouch: true,
       };
 
-  return (
-    <ViewTransitions>
-      <ReactLenis root options={scrollSettings}>
-        {children}
-      </ReactLenis>
-    </ViewTransitions>
-  );
+  return <ReactLenis root options={scrollSettings}>{children}</ReactLenis>;
 }

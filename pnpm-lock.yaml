@@ -20,21 +20,12 @@ importers:
       next:
         specifier: 15.5.18
         version: 15.5.18(react-dom@19.1.7(react@19.1.7))(react@19.1.7)
-      next-view-transitions:
-        specifier: ^0.3.4
-        version: 0.3.4(next@15.5.18(react-dom@19.1.7(react@19.1.7))(react@19.1.7))(react-dom@19.1.7(react@19.1.7))(react@19.1.7)
       react:
         specifier: 19.1.7
         version: 19.1.7
       react-dom:
         specifier: 19.1.7
         version: 19.1.7(react@19.1.7)
-      react-icons:
-        specifier: ^5.5.0
-        version: 5.5.0(react@19.1.7)
-      split-type:
-        specifier: ^0.3.4
-        version: 0.3.4
 
 packages:
 
@@ -272,13 +263,6 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  next-view-transitions@0.3.4:
-    resolution: {integrity: sha512-SSiskenQ8JkEFGzPjvFwC5LGGoqgTxM5dxexkeugxvcXFLpWI2ZUh4IsCURD3ovW+8Ue7xXlrtrpy8b7XR7IwQ==}
-    peerDependencies:
-      next: '>=14.0.0'
-      react: ^18.2.0
-      react-dom: ^18.2.0
-
   next@15.5.18:
     resolution: {integrity: sha512-eKL8zUJkX9Y5lE+RX/2YJoItVdGlIscyVyboeD9wSpp0PaGqjoA4tTpT2qPqz9ax+5IzGESyLSeZ/RCwbSZ2uQ==}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
@@ -312,11 +296,6 @@ packages:
     peerDependencies:
       react: ^19.1.7
 
-  react-icons@5.5.0:
-    resolution: {integrity: sha512-MEFcXdkP3dLo8uumGI5xN3lDFNsRtrjbOEKDLD7yv76v4wpnEq2Lt2qeHaQOr34I/wPN3s3+N08WkQ+CW37Xiw==}
-    peerDependencies:
-      react: '*'
-
   react@19.1.7:
     resolution: {integrity: sha512-sExZFfembjCLTr9ran4JS8W2Z9m3d0lbrOAuFreAR8krpw76YnK+lnzlkO4OvFjEuHzKc8rw94h0EAVSh/Gn+w==}
     engines: {node: '>=0.10.0'}
@@ -339,9 +318,6 @@ packages:
   source-map-js@1.2.1:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
-
-  split-type@0.3.4:
-    resolution: {integrity: sha512-otEk9vnD8qwfLsk3Lx0gz+qRkNIJCx0mlyL47ImP/DjMuV39d75Lpfwjn9fHteDRz0aoOblSzQjSNT9+Sswxcg==}
 
   styled-jsx@5.1.6:
     resolution: {integrity: sha512-qSVyDTeMotdvQYoHWLNGwRFJHC+i+ZvdBRYosOFgC+Wg1vx4frN2/RG/NA7SYqqvKNLf39P2LSRA2pu6n0XYZA==}
@@ -525,12 +501,6 @@ snapshots:
 
   nanoid@3.3.11: {}
 
-  next-view-transitions@0.3.4(next@15.5.18(react-dom@19.1.7(react@19.1.7))(react@19.1.7))(react-dom@19.1.7(react@19.1.7))(react@19.1.7):
-    dependencies:
-      next: 15.5.18(react-dom@19.1.7(react@19.1.7))(react@19.1.7)
-      react: 19.1.7
-      react-dom: 19.1.7(react@19.1.7)
-
   next@15.5.18(react-dom@19.1.7(react@19.1.7))(react@19.1.7):
     dependencies:
       '@next/env': 15.5.18
@@ -566,10 +536,6 @@ snapshots:
     dependencies:
       react: 19.1.7
       scheduler: 0.26.0
-
-  react-icons@5.5.0(react@19.1.7):
-    dependencies:
-      react: 19.1.7
 
   react@19.1.7: {}
 
@@ -614,8 +580,6 @@ snapshots:
     optional: true
 
   source-map-js@1.2.1: {}
-
-  split-type@0.3.4: {}
 
   styled-jsx@5.1.6(react@19.1.7):
     dependencies:
